@@ -1,0 +1,40 @@
+# Training data
+MyTTSDataset/
+
+# Checkpoints and model weights
+checkpoints/
+*.pt
+*.pth
+*.npz
+
+# Test outputs and generated audio
+test_outputs/
+output.wav
+*.wav
+
+# Training artefacts
+training_loss.png
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Byte-compiled
+*.pyc
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

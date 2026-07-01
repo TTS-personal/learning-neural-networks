@@ -1,0 +1,15 @@
+numpy
+scipy
+librosa
+soundfile
+tqdm
+matplotlib
+pandas
+unicodedata2
+
+# GPU support: install the version matching your CUDA toolkit.
+# Run `nvcc --version` to check. Comment out if no GPU is available.
+# CUDA 12.x:
+cupy-cuda12x
+# CUDA 11.x:
+# cupy-cuda11x
